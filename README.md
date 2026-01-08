@@ -27,6 +27,6 @@
     <a href="https://www.postgresql.org"><img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="postgresql"  alt="postgresql" width="40" height="40"/></a>&nbsp;
     <a href="https://git-scm.com"><img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/></a>
   </div>
-  <img src = "https://github-readme-stats.vercel.app/api?username=njprovk&&show_icons=true&theme=highcontrast"><br/>
-  <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=njprovk&layout=compact&theme=highcontrast">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=njprovk&show_icons=true&theme=radical"><br/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=njprovk&layout=compact&theme=radical">
 </div>
